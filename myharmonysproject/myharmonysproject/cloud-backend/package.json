@@ -1,0 +1,13 @@
+{
+  "name": "harmonys-secure-iotda-backend",
+  "version": "1.0.0",
+  "description": "FunctionGraph backend for Harmonys IoTDA secure gateway",
+  "main": "index.js",
+  "scripts": {
+    "start": "node local-server.js"
+  },
+  "dependencies": {
+    "@huaweicloud/huaweicloud-sdk-iotda": "^3.1.197",
+    "uuid": "8.3.2"
+  }
+}

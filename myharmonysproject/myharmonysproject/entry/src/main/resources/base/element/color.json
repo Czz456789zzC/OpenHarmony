@@ -1,0 +1,60 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#1A1A2E"
+    },
+    {
+      "name": "primary",
+      "value": "#4A90D9"
+    },
+    {
+      "name": "primary_dark",
+      "value": "#2C5F8A"
+    },
+    {
+      "name": "background",
+      "value": "#F0F2F5"
+    },
+    {
+      "name": "card_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "dark_background",
+      "value": "#1A1A2E"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1A1A2E"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#666666"
+    },
+    {
+      "name": "success",
+      "value": "#52C41A"
+    },
+    {
+      "name": "warning",
+      "value": "#FAAD14"
+    },
+    {
+      "name": "danger",
+      "value": "#E94560"
+    },
+    {
+      "name": "light_accent",
+      "value": "#F59E0B"
+    },
+    {
+      "name": "climate_accent",
+      "value": "#06B6D4"
+    },
+    {
+      "name": "door_accent",
+      "value": "#8B5CF6"
+    }
+  ]
+}

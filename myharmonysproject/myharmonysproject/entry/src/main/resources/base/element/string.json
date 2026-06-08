@@ -1,0 +1,60 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "基于OpenHarmony的智能家居设备控制系统"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Harmonys智能家居控制系统"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Harmonys智能家居"
+    },
+    {
+      "name": "app_title",
+      "value": "Harmonys智能家居"
+    },
+    {
+      "name": "tab_home",
+      "value": "控制中心"
+    },
+    {
+      "name": "tab_light",
+      "value": "照明中心"
+    },
+    {
+      "name": "tab_climate",
+      "value": "温湿度中心"
+    },
+    {
+      "name": "tab_door",
+      "value": "智能门锁"
+    },
+    {
+      "name": "light_title",
+      "value": "照明控制"
+    },
+    {
+      "name": "climate_title",
+      "value": "温湿度控制"
+    },
+    {
+      "name": "door_title",
+      "value": "智能门锁"
+    },
+    {
+      "name": "device_online",
+      "value": "设备在线"
+    },
+    {
+      "name": "device_offline",
+      "value": "设备离线"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "需要网络权限来访问华为云IoTDA平台"
+    }
+  ]
+}

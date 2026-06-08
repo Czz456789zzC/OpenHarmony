@@ -1,0 +1,69 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.pid
+
+# Node.js dependencies and package manager cache
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# HarmonyOS / DevEco generated files
+oh_modules/
+.ohpm/
+.hvigor/
+.appanalyzer/
+.preview/
+build/
+**/build/
+**/.test/
+.cxx/
+.clangd
+.clang-format
+.clang-tidy
+
+# Local machine configuration
+local.properties
+*.local
+.env
+.env.*
+!.env.example
+
+# Signing keys, certificates, and generated signing materials
+signing/
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cer
+*.p7b
+*profile*.json
+encrypted-password.txt
+
+# Credentials and private competition materials
+*credentials*
+*credential*
+*密码*
+*密钥*
+*secret*
+*token*
+
+# Office temporary files
+~$*
+*.tmp
